@@ -12,7 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - When the product needs details only you have, such as an account or an address, the agent builds a place where you enter them, or asks. It is told not to make you write a settings file unless you want to, and never to ask for a password or a key in the conversation.
 - When you will use a path or a command yourself, you get it word for word. The ban on code used to cover these too.
 - Where a question or a ticket has its own part for technical details, the agent may name files and code there. The main part still has to be enough for you to decide.
-- The agent is told to compare item by item before it says that everything is there or that something is missing.
+- Before the agent says that everything is there or that something is missing, and before it asks for your yes, it is told to check with a program or a search that would show an exception. Reading through the data doesn't count as a check.
+- After the agent changes data, it is told to look at the result before it tells you what is there.
 
 ### Changed
 - The agent is told to start every message with what happened and what it needs from you. Any step left before a change works, such as a restart, stands there too. When the work is done and it needs nothing, it says so there.
