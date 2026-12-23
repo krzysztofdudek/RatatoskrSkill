@@ -2,7 +2,7 @@
 
 # Ratatoskr
 
-**A translator between you and your codebase.** Ratatoskr changes how your coding agent talks to you: plain words about what changes in the product, never code, no invented timelines, and one clear yes before anything that can't be undone.
+**A translator between you and your codebase.** Ratatoskr changes how your coding agent talks to you: first what happened and what it needs from you, in plain words, then the rest if you need it at all.
 
 You ask for something in plain words, the agent answers in schemas, endpoints and "about two days", and you can't read the diff to check it built what you meant. You end up approving work you could not follow.
 
@@ -22,9 +22,9 @@ Then run `/reload-plugins` or restart Claude Code. No config, no API key.
 | The Ratatoskr skill, one Markdown file ([`skills/ratatoskr/SKILL.md`](skills/ratatoskr/SKILL.md)) | your Claude Code plugins | Holds every rule of how the agent talks to you. | On every turn where the agent answers you about your codebase or product. |
 | A session-start hook (`hooks/ratatoskr-session-start.sh`) | the plugin | Tells the agent to apply the skill from its first reply, and again after a context compaction. It carries no rules of its own. | At the start of every session. |
 
-- **Never touches:** your repository, your git, the network, and how the agent does the work. It governs only what the agent says to you.
+- **Never touches:** your repository, your git, the network, and how the agent does the work. It governs what the agent says to you and what it leaves for you to do.
 - **Needs:** an agent that reads skills; `bash` for the hook.
-- **Costs:** no money and no key. Because the hook activates it in every session, the skill file (about 5,100 words) is part of the agent's context in every session.
+- **Costs:** no money and no key. Because the hook activates it in every session, the skill file (about 850 words) is part of the agent's context in every session.
 - **In the agent's context:** one line from the hook at session start, then the skill body.
 
 <details>
@@ -52,10 +52,12 @@ A plain skill folder: copy [`skills/ratatoskr/SKILL.md`](skills/ratatoskr/SKILL.
 
 ## What changes on the first day
 
-- The agent talks about what a person using the product sees and does, not about code, even if you are technical or used the code word first.
-- It gives no time or effort estimate in any form; it describes scope, names what is unknown, or works to a time-box you set.
-- When your ask has two readings, it asks one question with the options and the default it would pick.
-- Before anything permanent, such as deleting accounts, it names exactly what is lost and waits for one clear yes.
+- Every message starts with what happened and what the agent needs from you. When it needs nothing, it says so there.
+- It talks about what a thing does for people. You get a name from the code, a path or a command only when you will use it, and then word for word.
+- It does itself what it can. A step it has to leave to you comes with what it is for and how to do it.
+- When several decisions are open, it asks one and says which answer it would take. It also tells you what it settled itself and what it will ask next.
+- Before it removes something people put into the product, such as accounts, it names exactly what goes and waits for your yes. If your request already named it and said it is for good, it doesn't ask again.
+- It gives no made-up time or effort estimate. It says what has to be done and what is still unknown.
 - A small, easy-to-undo ask stays a sentence or two.
 
 ## Start
@@ -66,26 +68,29 @@ A plain skill folder: copy [`skills/ratatoskr/SKILL.md`](skills/ratatoskr/SKILL.
 
 2. Ask for a change in product terms: "add 'remember me' to the login page".
 
-   You see: one question first, because the phrase has two readings.
+   You see: usually one question first, because the phrase has two readings.
 
-   > **One thing first:** "remember me" can mean two different things. Which do you want?
+   > Nothing has changed yet. **I need one decision from you:** what should "remember me" do?
    >
-   > 1. Keep people signed in between browser sessions, so they don't re-enter their password every time (a checkbox on the login form).
-   > 2. Just pre-fill the email field next time, but still ask for the password.
+   > 1. Keep people signed in, so they don't type their password every time. I'd take this one, because it is what most people expect from those words.
+   > 2. Fill in their email address next time, and still ask for the password.
    >
-   > I'd default to (1). Flag if not.
+   > With the first one, people stay signed in for 30 days. I settled that myself, so tell me if you want it shorter.
 
 3. Answer "option 1".
 
-   You see: a read-back before any work: what it thinks you asked for, what it would change and not change, who is affected, how easy it is to undo, any data notes, and how you check it afterwards in the product. It names the default it picked, such as a 30-day sign-in, so you can veto it.
+   You see: the work done, and a report in the same order.
+
+   > People can now tick "Remember me" on the login page and stay signed in for 30 days. I need nothing from you.
+   >
+   > To see it, sign in with the box ticked, close the browser and open the page again. I haven't tried it on a phone.
 
 ## What it does not do
 
-- It does not change what the agent builds or how; it governs only how the agent talks to you.
-- It does not read your mind; the read-back is there so you can catch a misunderstanding.
+- It does not tell the agent how to do the work. It does tell the agent to leave you as few steps as it can, and that can change what gets built, such as a page where you enter your account details instead of a file you would have to write.
+- It does not read your mind. The agent names what it settled for you, so you can catch a misunderstanding.
 - It reduces the risk of an irreversible step landing silently, and it cannot remove it if the agent fails to recognise a destructive step.
-- It flags compliance surfaces (GDPR, PCI, HIPAA, accessibility) in plain terms and gives no legal advice.
-- It has no memory between sessions, and it says so when you refer to one.
+- It has no memory between sessions.
 
 ## Remove it
 

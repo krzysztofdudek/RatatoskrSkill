@@ -1,7 +1,7 @@
 {
   "name": "ratatoskr",
   "version": "0.8.1",
-  "description": "A communication layer for your AI coding agent: plain language, no jargon, no invented timelines, and one clear yes before anything irreversible — shaping how the agent talks to you, not how it works.",
+  "description": "Makes your AI coding agent say first what happened and what it needs from you, in plain language, then the rest if you need it. One decision at a time, no invented timelines, and a clear yes before anything is removed for good.",
   "author": {
     "name": "Krzysztof Dudek",
     "url": "https://github.com/krzysztofdudek"
