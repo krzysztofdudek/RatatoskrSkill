@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/social-card.png" alt="Ratatoskr: changes how your coding agent talks to you, in plain words about what changes in the product, never code, no invented timelines, and one clear yes before anything that can't be undone." width="720"></p>
+<p align="center"><img src="assets/social-card.png" alt="Ratatoskr, the messenger: plain words from the agent, one sharp question at a time, and a clear yes before anything that cannot be undone." width="720"></p>
 
 # Ratatoskr
 
