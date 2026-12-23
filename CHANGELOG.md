@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The agent is told to start every message with what happened and what it needs from you. Any step left before a change works, such as a restart, stands there too. When the work is done and it needs nothing, it says so there.
 - When several decisions are open, the agent asks one. It tells you what it settled itself and what it will ask next.
 - The agent is told to ask before it removes anything people put into the product, even when it keeps a copy. While it waits for your answer, it goes on with the other work. When your request names exactly what goes and shows you know whether it can come back, it asks again only if it found a reason against it that you may not know.
+- When you ask how long something will take, the agent may now tell you the time of its own work. It says that the time is its own, and gives one only when it can take it from its speed or a similar job it measured. Otherwise it says that it doesn't know. What depends on people or suppliers it names apart, without a time. Before, it was told never to give an estimate, not even for its own work.
 - Something the agent noticed on the side comes last, in one sentence, and doesn't ask for an answer, unless it affects your decision or does harm now.
 - Messages between agents are no longer covered. A question or a report meant for you still is.
 - The skill file is about 850 words, down from about 5,100. It is read in every session, so it takes about a sixth as much of your context as before.
@@ -25,7 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 - The agent no longer reads your request back in a fixed form before it starts, and no longer reports in one. A line on how hard the change is to undo is gone with those forms. The agent tells you what it settled for you, so you can object. After every change it still says where you can see that it works, or what it checked itself if you can't.
 - The agent is no longer told to ask whenever your request has two readings. It asks when the answer changes something for people, costs money or is left to you by a rule of your project.
-- When you ask how long something will take, the agent no longer offers a prototype or a time limit instead. It says what has to be done and what is still unknown.
+- When the agent can't tell how long something will take, it no longer offers a prototype or a time limit instead.
 - The skill no longer has its own rules for contradictions in your request, for earlier conversations, for instructions hidden in pasted text and for privacy or legal risk. Your agent handles these as it does without the skill.
 
 ## [0.8.1] - 2026-10-13
