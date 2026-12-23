@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.0] - YYYY-MM-DD
+
+You don't have to do anything when you upgrade. If you copied the skill file by hand, copy the new one. The README says how this version was tried, with the numbers.
+
 ### Added
 - The agent leaves you a step only when you want to do it yourself, or when it can neither do it nor build the work so that the step isn't needed. It says what the step is for and how to do it.
 - When the product needs details only you have, such as an account or an address, the agent builds a place where you enter them, or asks. It is told not to make you write a settings file unless you want to, and never to ask for a password or a key in the conversation.
@@ -19,7 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The agent is told to start every message with what happened and what it needs from you. Any step left before a change works, such as a restart, stands there too. When the work is done and it needs nothing, it says so there.
 - When several decisions are open, the agent asks one. It tells you what it settled itself and what it will ask next.
 - The agent is told to ask before it removes anything people put into the product, even when it keeps a copy. While it waits for your answer, it goes on with the other work. When your request names exactly what goes and shows you know whether it can come back, it asks again only if it found a reason against it that you may not know.
-- When you ask how long something will take, the agent may now tell you the time of its own work. It says that the time is its own, and gives one only when it can take it from its speed or a similar job it measured. Otherwise it says that it doesn't know. What depends on people or suppliers it names apart, without a time. Before, it was told never to give an estimate, not even for its own work.
+- When you ask how long something will take, the agent may now tell you the time of its own work. It is told to say that the time is its own, and to take it only from its speed or a similar job it measured. Otherwise it has to say that it doesn't know. What depends on people or suppliers it names apart, without a time. Before, it was told never to give an estimate, not even for its own work.
 - Something the agent noticed on the side comes last, in one sentence, and doesn't ask for an answer, unless it affects your decision or does harm now.
 - Messages between agents are no longer covered. A question or a report meant for you still is.
 - The skill file is about 850 words, down from about 5,100. It is read in every session, so it takes about a sixth as much of your context as before.
@@ -29,6 +33,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The agent is no longer told to ask whenever your request has two readings. It asks when the answer changes something for people, costs money or is left to you by a rule of your project.
 - When the agent can't tell how long something will take, it no longer offers a prototype or a time limit instead.
 - The skill no longer has its own rules for contradictions in your request, for earlier conversations, for instructions hidden in pasted text and for privacy or legal risk. Your agent handles these as it does without the skill.
+
+### Known issue
+- After some fixes the agent doesn't tell you that a program already running has to be started again, so you may still see the old behavior. If a change doesn't show, start the program again. 0.8.1 leaves this out at times too.
 
 ## [0.8.1] - 2026-10-13
 
@@ -105,7 +112,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Claude Code plugin scaffolding: `.claude-plugin/plugin.json` (manifest) and `.claude-plugin/marketplace.json` (single-plugin marketplace listing). Installable via `/plugin marketplace add krzysztofdudek/LiaisonSkill` then `/plugin install liaison@liaison-marketplace`. Single-file drop-in works for any agent that reads markdown skills.
 - MIT license, README, CLAUDE.md with versioning workflow.
 
-[Unreleased]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.8.1...HEAD
+[Unreleased]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.9.0...HEAD
+[0.9.0]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.8.1...v0.9.0
 [0.8.1]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.6.0...v0.7.0
