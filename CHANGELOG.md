@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - The agent is told to start every message with what happened and what it needs from you. When the work is done and it needs nothing, it says so there.
 - When several decisions are open, the agent asks one. It tells you what it settled itself and what it will ask next.
-- The agent is told to ask before it removes anything people put into the product, even when it keeps a copy. While it waits for your answer, it goes on with the other work. When your request names exactly what goes and shows you know whether it can come back, it doesn't ask again.
+- The agent is told to ask before it removes anything people put into the product, even when it keeps a copy. While it waits for your answer, it goes on with the other work. When your request names exactly what goes and shows you know whether it can come back, it asks again only if it found a reason against it that you may not know.
 - Something the agent noticed on the side comes last, in one sentence, and doesn't ask for an answer, unless it affects your decision or does harm now.
 - Messages between agents are no longer covered. A question or a report meant for you still is.
 - The skill file is about 850 words, down from about 5,100. It is read in every session, so it takes about a sixth as much of your context as before.

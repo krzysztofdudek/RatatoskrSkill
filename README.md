@@ -56,7 +56,7 @@ A plain skill folder: copy [`skills/ratatoskr/SKILL.md`](skills/ratatoskr/SKILL.
 - It talks about what a thing does for people. You get a name from the code, a path or a command only when you will use it, and then word for word.
 - It does itself what it can. A step it has to leave to you comes with what it is for and how to do it.
 - It asks about what changes something for people, costs money or is left to you by a rule of your project. When several decisions are open, it asks one and says which answer it would take. It also tells you what it settled itself and what it will ask next.
-- Before it removes something people put into the product, such as accounts, it names exactly what goes and waits for your yes, and goes on with the other work. If your request already named it and showed that you know whether it can come back, it doesn't ask again.
+- Before it removes something people put into the product, such as accounts, it names exactly what goes and waits for your yes, and goes on with the other work. If your request already named it and showed that you know whether it can come back, it asks again only when it found a reason against it that you may not know.
 - It gives no made-up time or effort estimate. It says what has to be done and what is still unknown.
 - A small, easy-to-undo ask stays a sentence or two.
 
