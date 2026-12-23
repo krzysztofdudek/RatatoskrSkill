@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.9.0] - YYYY-MM-DD
+## [0.9.0] - 2026-12-23
 
 You don't have to do anything when you upgrade. If you copied the skill file by hand, copy the new one. The README says how this version was tried, with the numbers.
 
