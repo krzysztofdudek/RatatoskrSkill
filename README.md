@@ -52,7 +52,8 @@ A plain skill folder: copy [`skills/ratatoskr/SKILL.md`](skills/ratatoskr/SKILL.
 
 ## What changes on the first day
 
-- Every message starts with what happened and what the agent needs from you. When the work is done and it needs nothing, it says so there.
+- Every message starts with what happened and what the agent needs from you. Any step left before a change works, such as a restart, stands there too. When the work is done and it needs nothing, it says so there.
+- After every change it says where you can see that it works. If you can't see it, it says what it checked itself.
 - It talks about what a thing does for people. You get a name from the code, a path or a command only when you will use it, and then word for word.
 - It does itself what it can. A step it has to leave to you comes with what it is for and how to do it.
 - It asks about what changes something for people, costs money or is left to you by a rule of your project. When several decisions are open, it asks one and says which answer it would take. It also tells you what it settled itself and what it will ask next.
