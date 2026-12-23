@@ -52,11 +52,11 @@ A plain skill folder: copy [`skills/ratatoskr/SKILL.md`](skills/ratatoskr/SKILL.
 
 ## What changes on the first day
 
-- Every message starts with what happened and what the agent needs from you. When it needs nothing, it says so there.
+- Every message starts with what happened and what the agent needs from you. When the work is done and it needs nothing, it says so there.
 - It talks about what a thing does for people. You get a name from the code, a path or a command only when you will use it, and then word for word.
 - It does itself what it can. A step it has to leave to you comes with what it is for and how to do it.
-- When several decisions are open, it asks one and says which answer it would take. It also tells you what it settled itself and what it will ask next.
-- Before it removes something people put into the product, such as accounts, it names exactly what goes and waits for your yes. If your request already named it and said it is for good, it doesn't ask again.
+- It asks about what changes something for people, costs money or is left to you by a rule of your project. When several decisions are open, it asks one and says which answer it would take. It also tells you what it settled itself and what it will ask next.
+- Before it removes something people put into the product, such as accounts, it names exactly what goes and waits for your yes, and goes on with the other work. If your request already named it and showed that you know whether it can come back, it doesn't ask again.
 - It gives no made-up time or effort estimate. It says what has to be done and what is still unknown.
 - A small, easy-to-undo ask stays a sentence or two.
 
@@ -66,24 +66,24 @@ A plain skill folder: copy [`skills/ratatoskr/SKILL.md`](skills/ratatoskr/SKILL.
 
    You see: the agent's first reply already in plain words.
 
-2. Ask for a change in product terms: "add 'remember me' to the login page".
+2. Ask for a change in product terms: "let people close their account".
 
-   You see: usually one question first, because the phrase has two readings.
+   You see: usually one question first, because closing can mean two things and one of them can't be undone.
 
-   > Nothing has changed yet. **I need one decision from you:** what should "remember me" do?
+   > Nothing has changed yet. **I need one decision from you:** what happens to an account when somebody closes it?
    >
-   > 1. Keep people signed in, so they don't type their password every time. I'd take this one, because it is what most people expect from those words.
-   > 2. Fill in their email address next time, and still ask for the password.
+   > 1. It is switched off, and they can open it again later. I'd take this one, because people change their minds.
+   > 2. It is erased for good, with everything in it.
    >
-   > With the first one, people stay signed in for 30 days. I settled that myself, so tell me if you want it shorter.
+   > I settled one thing myself: the button goes at the bottom of the account page. Tell me if you want it somewhere else.
 
 3. Answer "option 1".
 
    You see: the work done, and a report in the same order.
 
-   > People can now tick "Remember me" on the login page and stay signed in for 30 days. I need nothing from you.
+   > People can now close their account at the bottom of the account page, and open it again by signing in. I need nothing from you.
    >
-   > To see it, sign in with the box ticked, close the browser and open the page again. I haven't tried it on a phone.
+   > To see it, close a test account and sign in with it again. I haven't tried it on a phone.
 
 ## What it does not do
 

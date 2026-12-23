@@ -1,7 +1,7 @@
 {
   "name": "ratatoskr",
   "version": "0.8.1",
-  "description": "Makes your AI coding agent say first what happened and what it needs from you, in plain language, then the rest if you need it. One decision at a time, no invented timelines, and a clear yes before anything is removed for good.",
+  "description": "Makes your AI coding agent say first what happened and what it needs from you, in plain language, then the rest if you need it. One decision at a time, no invented timelines, and a clear yes before anything that can't be undone.",
   "author": {
     "name": "Krzysztof Dudek",
     "url": "https://github.com/krzysztofdudek"
