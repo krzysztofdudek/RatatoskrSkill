@@ -19,12 +19,12 @@ Then run `/reload-plugins` or restart Claude Code. No config, no API key.
 
 | Piece | Where it lands | What it does | When it acts |
 |---|---|---|---|
-| The Ratatoskr skill, one Markdown file ([`skills/ratatoskr/SKILL.md`](skills/ratatoskr/SKILL.md)) | your Claude Code plugins | Holds every rule of how the agent talks to you. | On every turn where the agent answers you about your codebase or product. |
+| The Ratatoskr skill, one Markdown file ([`skills/ratatoskr/SKILL.md`](skills/ratatoskr/SKILL.md)) | your Claude Code plugins | Holds every rule of how the agent talks to you. | In a talk you began about your codebase or product, and in a question the agent puts to you. |
 | A session-start hook (`hooks/ratatoskr-session-start.sh`) | the plugin | Tells the agent to apply the skill from its first reply, and again after a context compaction. It carries no rules of its own. | At the start of every session. |
 
 - **Never touches:** your repository, your git, the network, and how the agent does the work. It governs what the agent says to you and what it leaves for you to do.
 - **Needs:** an agent that reads skills; `bash` for the hook.
-- **Costs:** no money and no key. Because the hook activates it in every session, the skill file (about 850 words) is part of the agent's context in every session.
+- **Costs:** no money and no key. The hook adds a short text to every session. The skill file (about 950 words) joins it once the agent talks with you.
 - **In the agent's context:** one line from the hook at session start, then the skill body.
 
 <details>
