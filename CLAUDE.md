@@ -4,7 +4,7 @@
 
 This repository exists solely so the author can develop and version the ratatoskr skill. The canonical file is `skills/ratatoskr/SKILL.md` — people install it as a Claude Code plugin (or copy that one file into their agent's skill dir). Nothing in this repo (CLAUDE.md, CHANGELOG.md, README.md, CI, etc.) may affect the skill's mechanics. All behavior must be self-contained in `skills/ratatoskr/SKILL.md`.
 
-Ratatoskr attaches to the agent and works alone. It is the **communication layer** — the courier that has the agent say first what happened and what it needs from the user, in plain words. It governs how the agent communicates on every turn and what it leaves for the user to do, not how the work is sequenced.
+Ratatoskr attaches to the agent and works alone. It is the **communication layer** — the courier that has the agent say first what happened and what it needs from the user, in plain words. It governs how the agent communicates whenever a person reads it and what it leaves for the user to do, not how the work is sequenced.
 
 ## Plugin scaffolding
 

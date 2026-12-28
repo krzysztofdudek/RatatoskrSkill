@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.1] - YYYY-MM-DD
+
+You don't have to do anything when you upgrade. If you copied the skill file by hand, copy the new one.
+
+### Changed
+- The skill is now for what you read: a talk you began, until its matter is settled, and a question the agent puts to you. A result you asked for and still wait for is part of that talk. Before, it applied to every turn where the agent talked to you.
+- In any other turn, such as one started by another agent, a schedule or a finished job, the agent is told to write one short line for the record, with no report and no "nothing is needed".
+
 ## [0.9.0] - 2026-12-23
 
 You don't have to do anything when you upgrade. If you copied the skill file by hand, copy the new one. The README says how this version was tried, with the numbers.
@@ -112,7 +120,8 @@ You don't have to do anything when you upgrade. If you copied the skill file by 
 - Claude Code plugin scaffolding: `.claude-plugin/plugin.json` (manifest) and `.claude-plugin/marketplace.json` (single-plugin marketplace listing). Installable via `/plugin marketplace add krzysztofdudek/LiaisonSkill` then `/plugin install liaison@liaison-marketplace`. Single-file drop-in works for any agent that reads markdown skills.
 - MIT license, README, CLAUDE.md with versioning workflow.
 
-[Unreleased]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.9.0...HEAD
+[Unreleased]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.9.1...HEAD
+[0.9.1]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.8.1...v0.9.0
 [0.8.1]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/krzysztofdudek/RatatoskrSkill/compare/v0.7.0...v0.8.0

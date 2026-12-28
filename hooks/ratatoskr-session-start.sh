@@ -3,10 +3,11 @@
 #
 # Purpose: ensure the ratatoskr communication discipline is ACTIVATED from the
 # very first turn of every session, without the agent asking or debating whether
-# to use it. This hook carries NO behaviour of its own — every rule lives in
-# skills/ratatoskr/SKILL.md. It only injects an activation instruction so the
-# agent applies the skill automatically, and re-asserts it after a context
-# compaction, where it would otherwise be most likely to fade.
+# to use it. Beyond when it applies and the line for other turns, it carries NO
+# behaviour — every rule lives in skills/ratatoskr/SKILL.md. It only injects an
+# activation instruction so the agent applies the skill automatically, and
+# re-asserts it after a context compaction, where it would otherwise be most
+# likely to fade.
 #
 # One script serves every platform we integrate with; only the JSON envelope
 # the host expects on stdout differs. The platform is passed as $1:
@@ -26,7 +27,7 @@
 
 mode="${1:-claude}"
 
-MESSAGE="Ratatoskr is the mandatory communication discipline for this session. Apply the ratatoskr skill (skills/ratatoskr/SKILL.md) on every user-facing turn, starting with your very first reply, automatically and without asking or discussing whether to use it — also re-apply it after any context compaction. Load the skill body and follow the rules defined there; this message only activates the skill and carries no rules of its own."
+MESSAGE="Ratatoskr is the mandatory communication discipline for what a person reads in this session: a talk they began, and a question you put to them. There, apply the ratatoskr skill (skills/ratatoskr/SKILL.md) from your very first reply, automatically and without asking or discussing whether to use it — also re-apply it after any context compaction. Load the skill body and follow the rules defined there. In any other turn, such as one that another agent, a schedule or a finished job started, write one short line for the record and nothing more to the person."
 
 case "$mode" in
   copilot)
