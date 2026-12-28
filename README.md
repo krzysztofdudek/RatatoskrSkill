@@ -125,44 +125,8 @@ claude plugin marketplace remove ratatoskr-marketplace
 
 On Copilot CLI, `copilot plugin uninstall ratatoskr@ratatoskr-marketplace`. On Cursor, delete the link in `~/.cursor/plugins/local/ratatoskr`. Uninstalling the plugin also removes the hook. Ratatoskr leaves nothing in your repository.
 
-## Where it fits
-
-Ratatoskr is an add-on of the family: it attaches to the agent, depends on no other family tool and keeps its own version.
-
 Read more: [The skill](skills/ratatoskr/SKILL.md) · [Changelog](CHANGELOG.md) · [Report a problem](https://github.com/krzysztofdudek/RatatoskrSkill/issues)
-
-## The Yggdrasil family
-
-**[Jarl](https://github.com/krzysztofdudek/JarlSkill)** is the loop. **[Yggdrasil](https://github.com/krzysztofdudek/Yggdrasil)** is the law. **[Grain](https://github.com/krzysztofdudek/Grain)** is the survey. Those three are the core, and they ship under one version number: one set of tools built and tested against each other. Each of them works alone. Where a repository has a check, the check decides what lands in a Jarl loop: a fresh reviewer can only stop a change, never make a failing check pass, and its word is recorded as testimony. A Jarl loop in a repository with no check lands on testimony alone, and says so. Law that stays inside one component is raised freely by the agent working it. Law or decisions that reach a whole type of code are shared vocabulary: the agent proposes them and they run as advice at once, and the client — the one person the whole system answers to — admits them in one batch when the work closes. Only the client lowers or vetoes law. The core's shared machine contracts are registered on [one page](https://krzysztofdudek.github.io/Yggdrasil/family-contracts). The family is developed in the open in [Althing](https://github.com/krzysztofdudek/Althing): its releases, research and rulings.
-
-Start at the step where it hurts.
-
-| Where it hurts | Start with |
-|---|---|
-| More issues than one agent can hold in its head | **Jarl** |
-| The agent keeps breaking what was agreed | **Yggdrasil** |
-| Nobody knows what was agreed | **Grain**, which earns its keep the moment you are about to write law |
-
-| Core | What it holds |
-|---|---|
-| **[Jarl](https://github.com/krzysztofdudek/JarlSkill)** | The loop. Everything seen becomes an issue, each piece of work gets one worker in its own worktree, nothing closes without evidence and a review, and no code closes without a fresh reviewer's word. Rulings keep their history, and a ruling about a whole type of code goes to the client in one batch when the loop closes. |
-| **[Yggdrasil](https://github.com/krzysztofdudek/Yggdrasil)** | The law. The architecture graph, the rules over it and the log of why, checked before the agent moves on and re-proved in CI without a key. A rule that reaches a whole type runs as advice until the client ratifies it. |
-| **[Grain](https://github.com/krzysztofdudek/Grain)** | The survey. Mines a repository's own code and history into a first graph — components, dependencies, and the rules the code already keeps, each with the count of places that break it today; Yggdrasil accepts it with one command. It measures and never blocks. |
-
-Three add-ons attach to the agent rather than to the graph; each works alone, depends on nothing in the family and keeps its own version.
-
-| Add-on | Stage | What it makes the agent prove |
-|---|---|---|
-| **Ratatoskr** (this one) | request → intent | Keeps the agent talking to you in plain words, not code, so you can follow what it's doing. |
-| **[Urd](https://github.com/krzysztofdudek/UrdSkill)** | intent → code | When the spec is ambiguous, it consults the source of truth and asks, it doesn't guess. |
-| **[Researcher](https://github.com/krzysztofdudek/ResearcherSkill)** | code → measured result | Point it at a metric and it runs experiments, hypotheses kept and discarded. |
 
 ## License
 
 MIT. Made by [Krzysztof Dudek](https://github.com/krzysztofdudek).
-
----
-
-<div align="center">
-  <img src="yggdrasil.svg" alt="Yggdrasil" width="150" />
-</div>
